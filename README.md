@@ -1,10 +1,10 @@
-# 🏛️ Decentralized Blockchain Auction System
+#  Decentralized Blockchain Auction System
 
 An academic blockchain implementation demonstrating cryptographic trust, immutability, and transparent decentralized bidding.
 
 ---
 
-## 🌟 Key Features
+##  Key Features
 
 - **SHA-256 Cryptographic Chaining**: Every bid is sealed in an immutable block with a SHA-256 hash pointer to the previous block.
 - **Genesis Block & Mining**: Auto-initializes with a Genesis Block and dynamically mines new blocks upon bid acceptance.
@@ -16,7 +16,7 @@ An academic blockchain implementation demonstrating cryptographic trust, immutab
 
 ---
 
-## 🚀 How to Run Locally
+##  How to Run Locally
 
 1. **Clone or Download Repository**:
    ```bash
@@ -37,7 +37,7 @@ An academic blockchain implementation demonstrating cryptographic trust, immutab
 
 ---
 
-## 🌐 Deploy Free to Streamlit Community Cloud (To Get a Public Link)
+##  Deploy Free to Streamlit Community Cloud (To Get a Public Link)
 
 Follow these quick steps to get a free live URL (e.g., `https://your-auction-project.streamlit.app`) to share with your professor:
 
@@ -68,7 +68,7 @@ Follow these quick steps to get a free live URL (e.g., `https://your-auction-pro
 
 ---
 
-## 📐 Blockchain Architecture
+##  Blockchain Architecture
 
 | Component | Implementation | Description |
 |---|---|---|
